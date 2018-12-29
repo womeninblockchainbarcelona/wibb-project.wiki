@@ -36,6 +36,7 @@ The WIBB events are classified on:
 * technical workshops
 * networking events
 * panel discussion
+
 The common denominator of these events is that the speakers/leads are always women.
 Each event will be focused to address a specific topic. This topic will be classified in one of the 6 topics we have defined (can be redefined in the course of our experience).
 The idea is to fulfill each of these categories with knowledge, insights and ideas coming from the events. These categories, will interconnect with each other (still tbd). 
