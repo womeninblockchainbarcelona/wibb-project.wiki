@@ -10,8 +10,10 @@ On the bottom layer we have the basic understanding of the primary pillars that 
 xxx
 ### Economy
 xxx
-### Information and Communication
+### Information 
 xx
+### Communication
+xxx
 ### Identity
 xxx
 ### Privacy
