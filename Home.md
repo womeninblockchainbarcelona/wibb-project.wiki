@@ -45,4 +45,13 @@ WIBB Platform will gather all the know-how derived from the events. This is extr
 The idea, still in its concept, is to create a system where participants can connect knowledge. The interesting thing here is connecting knowledge from different disciplines (with the common nexus of blockchain).  WIBB Platform will also act as the event “connecting-thread”.
 First approach would be a decentralized platform on top of Ethereum deployed on IPFS.
 The basis of the needed features is currently under definition, hoping receiving more inputs derived from the future event themselves.
+# About the WIBB Group
+## Decentralized Organization
+xxx
+## Location
+We are based in Barcelona.
+We are connected globally around the world.
+## Social Media
+* [Twitter Account](https://twitter.com/wiblockchainbcn)
+* [Meetup Group](https://www.meetup.com/es-ES/Women-in-Blockchain-Barcelona-Local-Group/)
 
